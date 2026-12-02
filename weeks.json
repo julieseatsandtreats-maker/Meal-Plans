@@ -1,5 +1,45 @@
 [
  {
+  "week": "2026-12-07",
+  "label": "December 7 to 13",
+  "url": "/2026-12-07/",
+  "dinners": [
+   "Poppy Seed Chicken",
+   "Ground Beef and Broccoli",
+   "Crock Pot Zuppa Toscana",
+   "Cheeseburger Pie",
+   "Chicken Quesadillas",
+   "Ravioli Lasagna",
+   "Crock Pot Chicken Pot Pie"
+  ],
+  "slugs": [
+   "poppy-seed-chicken",
+   "ground-beef-and-broccoli",
+   "light-crock-pot-zuppa-toscana-recipe",
+   "cheeseburger-pie",
+   "chicken-quesadilla",
+   "easy-cheese-ravioli-lasagna",
+   "crock-pot-chicken-pot-pie"
+  ],
+  "swaps": [
+   "cheesy-chicken-broccoli-and-rice-casserole",
+   "baked-chicken-legs",
+   "hamburger-and-zucchini-skillet",
+   "hamburger-stroganoff",
+   "crock-pot-creamy-tortellini-soup",
+   "crock-pot-white-chicken-chili",
+   "beef-enchiladas",
+   "baked-rigatoni",
+   "air-fryer-chicken-parmesan",
+   "crack-chicken",
+   "one-pot-ham-penne-skillet-recipe",
+   "stromboli",
+   "crock-pot-chicken-and-noodles",
+   "chicken-tetrazzini"
+  ],
+  "dessert": "rocky-road-cookies"
+ },
+ {
   "week": "2026-11-30",
   "label": "November 30 to December 6",
   "url": "/2026-11-30/",
