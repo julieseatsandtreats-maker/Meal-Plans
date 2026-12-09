@@ -1,5 +1,45 @@
 [
  {
+  "week": "2026-12-14",
+  "label": "December 14 to 20",
+  "url": "/2026-12-14/",
+  "dinners": [
+   "Beef Noodle Soup",
+   "Chicken Alfredo Roll Ups",
+   "Crock Pot Swedish Meatballs",
+   "One Pan Parmesan Pork Chops and Veggies",
+   "Baked Chicken Wings",
+   "Shrimp Scampi",
+   "Crock Pot Coca Cola Ham"
+  ],
+  "slugs": [
+   "beef-noodle-soup",
+   "chicken-alfredo-roll-ups",
+   "swedish-meatballs",
+   "one-pan-parmesan-pork-chops-and-veggies-recipe",
+   "baked-chicken-wings",
+   "shrimp-scampi-with-linguini",
+   "crock-pot-coca-cola-ham"
+  ],
+  "swaps": [
+   "easy-lasanga-soup",
+   "crock-pot-beef-vegetable-soup",
+   "crockpot-garlic-parmesan-chicken-pasta",
+   "cheesy-chicken-noodle-casserole",
+   "mississippi-pot-roast-crock-pot",
+   "hamburger-wild-rice-casserole",
+   "shake-and-bake-pork-chops",
+   "air-fryer-pork-tenderloin",
+   "air-fryer-chicken-wings",
+   "air-fryer-chicken-legs",
+   "air-fryer-shrimp",
+   "parmesan-crusted-tilapia",
+   "crock-pot-brown-sugar-pinapple-ham",
+   "pineapple-glazed-ham"
+  ],
+  "dessert": "ranger-cookies"
+ },
+ {
   "week": "2026-12-07",
   "label": "December 7 to 13",
   "url": "/2026-12-07/",
