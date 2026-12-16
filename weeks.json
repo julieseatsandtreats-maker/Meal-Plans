@@ -1,5 +1,45 @@
 [
  {
+  "week": "2026-12-21",
+  "label": "December 21 to 27",
+  "url": "/2026-12-21/",
+  "dinners": [
+   "John Wayne Casserole",
+   "French Onion Chicken",
+   "Crockpot Pizza Casserole",
+   "Chicken Wild Rice Soup",
+   "Oven Baked Ribs",
+   "Baja Shrimp Tacos",
+   "Salisbury Steak"
+  ],
+  "slugs": [
+   "john-wayne-casserole",
+   "french-onion-chicken",
+   "crock-pot-pizza-pasta",
+   "wild-rice-soup",
+   "oven-baked-ribs",
+   "baja-shrimp-tacos",
+   "salisbury-steak"
+  ],
+  "swaps": [
+   "easy-baked-tacos-recipe",
+   "sloppy-joe-under-a-bun-casserole",
+   "air-fryer-chicken-thighs",
+   "sheet-pan-hawaiian-chicken",
+   "mexican-skillet-pasta",
+   "slow-cooker-lasagna",
+   "mashed-potato-soup",
+   "chicken-gnocchi-soup",
+   "crock-pot-cranberry-pork-loin",
+   "pork-loin-roast",
+   "shrimp-tacos",
+   "mexican-fish-stick-tacos",
+   "crock-pot-ranch-roast",
+   "homemade-hamburger-helper"
+  ],
+  "dessert": "christmas-cupcakes"
+ },
+ {
   "week": "2026-12-14",
   "label": "December 14 to 20",
   "url": "/2026-12-14/",
