@@ -258,7 +258,7 @@
     <button class="btn" id="jm-share">Text my list</button>
     <button class="btn" id="jm-reset">Start over</button>
   </div>
-  <p style="margin:10px 20px 0;font-size:13px;line-height:1.45;color:var(--muted)">Ordering groceries? Tap <b>Add my list to Walmart</b> to fill your Walmart cart with everything you haven’t checked off, or tap Instacart or Walmart next to any item.</p>
+  <p style="margin:10px 20px 0;font-size:13px;line-height:1.45;color:var(--muted)">Ordering groceries? Tap <b>Add my list to Walmart</b> to fill your Walmart cart with everything you haven’t checked off, or tap Instacart or Walmart next to any item. As a Walmart Creator, I may earn a small commission when you order through these links, at no extra cost to you. #WalmartPartner</p>
   <div id="jm-list"></div>
 
   <div class="tile" style="background:var(--mint);color:#1A1A1A">
@@ -577,7 +577,8 @@ async function fullPDF(b){
 function walmartRows(){var r=[];shopping().forEach(function(sec){sec.rows.forEach(function(x){if(x.wm&&!st.g[x.k])r.push(x)})});return r}
 (function(){var b=$('jm-walmart');if(!ITEMS.some(function(x){return x.wm})){b.style.display='none';return}
   b.onclick=function(){var r=walmartRows();if(!r.length){toast('Everything’s checked off. Nothing left to add!');return}
-    var url='https://affil.walmart.com/cart/addToCart?items='+r.map(function(x){return x.wm.id+'|'+x.wm.q}).join(',')+(PLAN.walmart_suffix||'');
+    var cart='https://affil.walmart.com/cart/addToCart?items='+r.map(function(x){return x.wm.id+'|'+x.wm.q}).join(',')+(PLAN.walmart_suffix||'');
+    var url='https://goto.walmart.com/c/3699778/565706/9383?veh=aff&u='+encodeURIComponent(cart)+'&subId1=meals-1214&subId2=planner-cart';
     track('planner_walmart_cart',{items:r.length,dinners:nSel()});
     var w=window.open(url,'_blank');if(!w)location.href=url;
     wmSheet(r)}})();
