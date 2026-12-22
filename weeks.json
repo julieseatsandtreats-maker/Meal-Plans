@@ -1,5 +1,45 @@
 [
  {
+  "week": "2026-12-28",
+  "label": "December 28 to January 3",
+  "url": "/2026-12-28/",
+  "dinners": [
+   "Chicken, Green Beans & Potatoes",
+   "Hamburger Macaroni Soup",
+   "Crock Pot Olive Garden Chicken",
+   "Old Bay Shrimp Boil",
+   "Crockpot Chili",
+   "Chicken Tater Tot Casserole",
+   "Stuffed Pork Tenderloin"
+  ],
+  "slugs": [
+   "green-beans-chicken-potatoes",
+   "hamburger-macaroni-soup",
+   "crock-pot-olive-garden-chicken-pasta",
+   "shrimp-boil",
+   "famous-chili",
+   "chicken-tater-tot-casserole",
+   "stuffed-pork-tenderloin"
+  ],
+  "swaps": [
+   "honey-garlic-chicken-drumsticks-recipe",
+   "smothered-chicken",
+   "american-goulash",
+   "porcupine-meatballs",
+   "chicken-yum-yum",
+   "crock-pot-chicken-cacciatore",
+   "pepperoni-pizza-sliders",
+   "shrimp-penne-with-garlic-sauce",
+   "french-dip-sandwiches",
+   "large-batch-sloppy-joes",
+   "chicken-and-dumpling-casserole",
+   "marry-me-chicken",
+   "honey-baked-ham",
+   "parmesan-crusted-pork-chops"
+  ],
+  "dessert": "cosmic-brownies"
+ },
+ {
   "week": "2026-12-21",
   "label": "December 21 to 27",
   "url": "/2026-12-21/",
