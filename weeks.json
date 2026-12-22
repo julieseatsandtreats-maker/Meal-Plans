@@ -1,5 +1,45 @@
 [
  {
+  "week": "2027-01-04",
+  "label": "January 4 to 10",
+  "url": "/2027-01-04/",
+  "dinners": [
+   "Chicken Cobbler",
+   "Pasta e Fagioli",
+   "Crock Pot Meatloaf",
+   "Air Fryer Chicken Nuggets",
+   "Taco Pizza",
+   "Ham & Cheese Tortellini",
+   "Chicken Drumstick Lollipops"
+  ],
+  "slugs": [
+   "chicken-cobbler",
+   "pasta-e-fagioli",
+   "crock-pot-meatloaf-veggies",
+   "air-fryer-chicken-nuggets",
+   "taco-pizza",
+   "tempting-tortellini-ham",
+   "chicken-drumstick-lollipops"
+  ],
+  "swaps": [
+   "chicken-pot-pie-soup-recipe",
+   "chicken-noodle-soup",
+   "hamburger-soup",
+   "baked-ziti",
+   "crock-pot-chicken-tortilla-soup",
+   "light-crock-pot-fiesta-chicken-rice-bowls",
+   "cheeseburger-sliders",
+   "baked-hamburgers",
+   "roast-beef-sliders",
+   "mushroom-swiss-burger",
+   "ham-and-spinach-casserole",
+   "sub-in-a-tub-sliders",
+   "baked-chicken-thighs",
+   "baked-chicken-wings"
+  ],
+  "dessert": "special-k-bars"
+ },
+ {
   "week": "2026-12-28",
   "label": "December 28 to January 3",
   "url": "/2026-12-28/",
